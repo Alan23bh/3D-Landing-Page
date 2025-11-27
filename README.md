@@ -1,16 +1,49 @@
-# React + Vite
+# 🚀 3D Startup Landing Page (React + Vite + Tailwind)
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A modern, interactive, and fully responsive startup landing page built with **React**, **Vite**, and **Tailwind CSS**, featuring **3D objects**, smooth animations, and a clean developer-focused design.
 
-Currently, two official plugins are available:
+This project showcases front-end skills that matter to real-world web apps: component-based architecture, responsive UI, animation libraries, 3D scenes, and optimized performance using Vite.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+---
 
-## React Compiler
+## 🌟 Live Demo
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+👉  https://3-d-landing-page-three.vercel.app/
 
-## Expanding the ESLint configuration
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+---
+
+## 🧠 Features
+
+- ⚡ **React + Vite** for fast development and optimized builds  
+- 🎨 **Tailwind CSS** for responsive, utility-first styling  
+- 🧩 **Reusable components** (Header, Hero, etc.)  
+- 🌀 **AOS (Animate On Scroll)** for fade/zoom/move transitions  
+- 🎮 **Spline 3D interactive object**  
+  - Follows user mouse movement  
+  - Click + drag rotation  
+  - GPU-accelerated WebGL rendering  
+- ⭐ **Boxicons** for clean vector icons  
+- 📱 Fully responsive for mobile → desktop  
+- 🌑 Dark, modern UI inspired by developer SaaS landing pages  
+
+---
+
+## 📸 Preview
+
+_<img width="787" height="555" alt="Screenshot 2025-11-27 at 12 35 39 PM" src="https://github.com/user-attachments/assets/c81afcb3-8a00-4466-a51e-f797a35dbf0b" />_
+
+
+---
+
+## 🛠️ Technologies Used
+
+- **React 18**
+- **Vite**
+- **Tailwind CSS**
+- **Spline 3D**
+- **AOS (Animate On Scroll)**
+- **Boxicons**
+- **JavaScript (ES6+)**
+
+---
